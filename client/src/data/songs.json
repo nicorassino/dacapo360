@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ten",
+    "name": "Ten",
+    "backgroundColor": "#3d2914",
+    "textColor": "#f5ebe0",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/PearlJam-Ten2.jpg"
+  },
+  {
+    "id": "vs",
+    "name": "Vs.",
+    "backgroundColor": "#1c1c1c",
+    "textColor": "#e8d5c4",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f9/PearlJam-Vs.jpg"
+  },
+  {
+    "id": "vitalogy",
+    "name": "Vitalogy",
+    "backgroundColor": "#2a1810",
+    "textColor": "#ece3d9",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/38/PearlJamVitalogy.jpg"
+  },
+  {
+    "id": "no-code",
+    "name": "No Code",
+    "backgroundColor": "#4a3728",
+    "textColor": "#f0ede8",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/PearlJam-NoCode.jpg"
+  },
+  {
+    "id": "banda-ejemplo",
+    "name": "Foto banda (ejemplo)",
+    "backgroundColor": "#0a0a0a",
+    "textColor": "#f5f5f5",
+    "imageUrl": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&q=80"
+  }
+]
